@@ -1,14 +1,4 @@
-/*
-Ann Pan - final website styles
 
-rule syntax
-selector {
-    property: value;
-}
-*/
-
-
-/* wildcard selector: applies to everything */
 * {
     box-sizing: border-box;
 }
@@ -40,13 +30,13 @@ body {
 
 /* ---------- BODY MAP (home page) ---------- */
 
-/* the box that holds all the body pieces */
+
 .body-map {
     width: 65vw;
-    margin-left: 35vw;          /* pushes the body toward the middle */
+    margin-left: 35vw;         
 }
 
-/* every piece of the body has the same width, so they line up */
+
 .body-map img {
     width: 30vw;
 }
@@ -72,7 +62,7 @@ body {
 }
 
 
-/* ---------- PROJECT PAGES (like hats.html) ---------- */
+/* ---------- PROJECT PAGES  ---------- */
 
 .page {
     width: 60vw;
