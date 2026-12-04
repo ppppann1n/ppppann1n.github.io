@@ -1,0 +1,101 @@
+/*
+Ann Pan - final website styles
+
+rule syntax
+selector {
+    property: value;
+}
+*/
+
+
+/* wildcard selector: applies to everything */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    margin: 0;
+    overflow-x: clip;
+    background-color: white;
+    color: black;
+    font-family: sans-serif;
+}
+
+
+/* ---------- MENU ---------- */
+
+.menu {
+    font-family: monospace;
+    font-size: 14px;
+    margin: 20px;
+}
+
+/* every link inside the menu */
+.menu a {
+    color: black;
+    margin-right: 24px;
+}
+
+
+/* ---------- BODY MAP (home page) ---------- */
+
+/* the box that holds all the body pieces */
+.body-map {
+    width: 65vw;
+    margin-left: 35vw;          /* pushes the body toward the middle */
+}
+
+/* every piece of the body has the same width, so they line up */
+.body-map img {
+    width: 30vw;
+}
+
+/* the project name next to each piece */
+.label {
+    font-family: monospace;
+    font-size: 12px;
+    color: black;
+    background-color: white;
+}
+
+/* the links in the body map are red */
+.body-map a {
+    color: crimson;
+}
+
+.hint {
+    font-family: monospace;
+    font-size: 12px;
+    color: gray;
+    margin-left: 45vw;
+}
+
+
+/* ---------- PROJECT PAGES (like hats.html) ---------- */
+
+.page {
+    width: 60vw;
+    margin-left: 20vw;
+}
+
+.part-number {
+    font-family: monospace;
+    color: crimson;
+    margin: 0;
+}
+
+h1 {
+    font-size: 48px;
+    margin-top: 0;
+}
+
+.project {
+    margin-bottom: 60px;
+}
+
+/* every picture inside a project */
+.project img {
+    width: 100%;
+    background-color: lightgray;
+}
