@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 1300 400 150" width="400" height="150">
+<!-- Body drawing: original line drawing made by Claude (Anthropic AI) for Ann Pan's website, 2026. -->
+<style>
+.o{fill:none;stroke:#111;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.w{fill:#fff;stroke:#111;stroke-width:1.3;stroke-linejoin:round}
+.d{fill:none;stroke:#111;stroke-width:0.6;stroke-linecap:round}
+.h{fill:none;stroke:#111;stroke-width:0.6;stroke-dasharray:4 3}
+.c{fill:none;stroke:#999;stroke-width:0.5;stroke-dasharray:14 3 2 3}
+.l{fill:none;stroke:#111;stroke-width:0.4}
+.k{fill:#111}
+.t{font-family:monospace;font-size:7.5px;fill:#111}
+.s{font-family:monospace;font-size:9px;fill:crimson}
+.r{fill:none;stroke:crimson;stroke-width:1.2}
+.p{fill:crimson}
+</style>
+
+<!-- PHYSICAL -->
+<!-- latex light hat on the head: a lampshade crown with a soft brim and a bow -->
+<path class="h" d="M200,-36 L200,-50 M186,-34 L178,-46 M214,-34 L222,-46"/>
+<path class="w" d="M168,40 L174,-26 L226,-26 L232,40 Z"/>
+<ellipse class="w" cx="200" cy="-26" rx="26" ry="5"/>
+<path class="d" d="M182,-21 L188,36 M200,-21 L200,38 M218,-21 L212,36 M173,-4 C190,2 210,2 227,-4 M171,16 C190,22 210,22 229,16"/>
+<path class="w" d="M118,44 C130,30 170,36 200,36 C230,36 270,30 282,44 C270,58 230,54 200,54 C170,54 130,58 118,44 Z"/>
+<path class="d" d="M132,46 C150,50 175,50 200,50 C225,50 250,50 268,46"/>
+<path class="w" d="M176,34 L160,24 L161,44 Z"/>
+<path class="w" d="M176,34 L192,24 L191,44 Z"/>
+<circle class="k" cx="176" cy="34" r="2.2"/>
+<path class="l" d="M358,-8 L228,-8"/><circle class="k" cx="228" cy="-8" r="1.5"/><text class="t" x="362" y="-6">260106</text>
+
+<!-- ruffle collar around the neck (Wearable Diary) -->
+<path class="w" d="M166,252 C180,262 220,262 234,252 L238,262 C222,274 178,274 162,262 Z"/>
+<path class="o" d="M162,262 Q165,272 171,267 Q175,277 182,270 Q187,280 194,272 Q200,281 206,272 Q213,280 218,270 Q225,277 229,267 Q235,272 238,262"/>
+<path class="d" d="M170,258 L168,266 M180,261 L179,270 M190,263 L190,272 M200,263 L200,273 M210,263 L210,272 M220,261 L221,270 M230,258 L232,266"/>
+<rect class="w" x="222" y="268" width="7" height="14" rx="1" transform="rotate(-8 225 268)"/>
+<path class="d" d="M223,273 L229,272 M223.5,277 L229.5,276"/>
+<path class="l" d="M358,262 L240,262"/><circle class="k" cx="240" cy="262" r="1.5"/><text class="t" x="362" y="264">260105</text>
+
+<!-- plushie cat next to the right forearm (viewer's left), like it is held in the arm -->
+<path class="h" d="M44,566 L72,580"/>
+<path class="l" d="M6,548 L34,548"/><text class="t" x="6" y="545">260506</text>
+<g transform="translate(-26.5,-440.5) scale(0.75)">
+<path class="w" d="M62,1356 C50,1372 47,1402 55,1420 L101,1420 C107,1402 101,1378 84,1358 Z"/>
+<path class="o" d="M100,1414 C114,1412 118,1394 109,1385 C106,1382 103,1384 104,1388"/>
+<path class="w" d="M57,1338 L55,1318 L68,1330 Z"/>
+<path class="w" d="M73,1330 L86,1318 L85,1338 Z"/>
+<circle class="w" cx="70" cy="1344" r="16"/>
+<path class="h" d="M70,1328 L70,1360 M79,1362 C84,1380 86,1400 83,1420"/>
+<path class="d" d="M61,1342 L66,1347 M66,1342 L61,1347 M74,1342 L79,1347 M79,1342 L74,1347"/>
+<path class="d" d="M68,1351 L70,1353 L72,1351"/>
+<path class="d" d="M54,1352 L46,1350 M54,1355 L46,1357 M86,1352 L94,1350 M86,1355 L94,1357"/>
+<path class="d" d="M66,1392 L66,1420 M75,1392 L75,1420"/>
+<path class="d" d="M88,1378 L97,1385 M90,1392 L100,1396 M58,1386 L64,1381"/>
+</g>
+
+<!-- paper sumo wrestlers on a cardboard ring, next to the right knee (viewer's left) -->
+<path class="h" d="M128,1176 L98,1250"/>
+<ellipse class="w" cx="72" cy="1262" rx="40" ry="9"/>
+<ellipse class="h" cx="72" cy="1262" rx="32" ry="6"/>
+<rect class="w" x="52" y="1236" width="14" height="22" rx="1"/>
+<rect class="w" x="54" y="1225" width="10" height="10" rx="1"/>
+<rect class="w" x="80" y="1238" width="14" height="20" rx="1"/>
+<rect class="w" x="82" y="1229" width="10" height="9" rx="1"/>
+<path class="d" d="M66,1244 L80,1245 M66,1249 L80,1248"/>
+<circle class="k" cx="57" cy="1229" r="0.9"/><circle class="k" cx="61" cy="1229" r="0.9"/>
+<circle class="k" cx="85" cy="1233" r="0.9"/><circle class="k" cx="89" cy="1233" r="0.9"/>
+<path class="l" d="M38,1212 L54,1226"/><circle class="k" cx="54" cy="1226" r="1.5"/><text class="t" x="6" y="1214">260507</text>
+
+<!-- ring brace on the left shin (viewer's right) -->
+<ellipse class="o" cx="248" cy="1250" rx="34" ry="6"/>
+<ellipse class="o" cx="248" cy="1390" rx="30" ry="6"/>
+<path class="d" d="M218,1252 L222,1392 M278,1252 L274,1392 M248,1256 L248,1396"/>
+<path class="d" d="M214,1250 L232,1252 M282,1250 L264,1252 M218,1390 L234,1391 M278,1390 L262,1391"/>
+<circle class="k" cx="218" cy="1252" r="1.8"/>
+<circle class="k" cx="278" cy="1252" r="1.8"/>
+<circle class="k" cx="222" cy="1392" r="1.8"/>
+<circle class="k" cx="274" cy="1392" r="1.8"/>
+  <path class="l" d="M358,1250 L282,1250"/><circle class="k" cx="282" cy="1250" r="1.5"/><text class="t" x="362" y="1252">260504</text>
+  <path class="l" d="M358,1390 L278,1390"/><circle class="k" cx="278" cy="1390" r="1.5"/><text class="t" x="362" y="1392">260505</text>
+
+<!-- whiskers coming out of the ring brace on the left shin (viewer's right): steel wire with looped tips -->
+<path class="d" d="M278,1322 C298,1318 316,1312 334,1304 M278,1340 C300,1340 320,1338 340,1334 M277,1358 C296,1362 312,1368 328,1376 M219,1334 C206,1330 198,1324 190,1316"/>
+<circle class="d" cx="336" cy="1303" r="2"/><circle class="d" cx="342" cy="1334" r="2"/><circle class="d" cx="330" cy="1377" r="2"/><circle class="d" cx="188" cy="1315" r="2"/>
+
+<!-- /PHYSICAL -->
+</svg>
