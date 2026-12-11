@@ -1,0 +1,213 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    margin: 0;
+    overflow-x: clip;
+    background-color: white;
+    color: black;
+    font-family: sans-serif;
+}
+
+/* links on every page are red */
+a {
+    color: crimson;
+}
+
+
+/* ---------- MENU ---------- */
+
+.menu {
+    font-family: monospace;
+    font-size: 14px;
+    margin: 20px;
+}
+
+/* every link inside the menu */
+.menu a {
+    color: black;
+    margin-right: 24px;
+}
+
+
+/* ---------- CATEGORY (digital / physical) ---------- */
+
+.category {
+    font-family: monospace;
+    font-size: 16px;
+    margin-left: 35vw;
+}
+
+/* each category button */
+.category a {
+    color: black;
+    background-color: lightgray;
+    text-decoration: none;
+    margin-right: 16px;
+}
+
+/* the category you are looking at now */
+.category .on {
+    color: white;
+    background-color: crimson;
+}
+
+
+/* ---------- BODY MAP (home page) ---------- */
+
+
+.body-map {
+    width: 65vw;
+    margin-left: 35vw;
+}
+
+
+.body-map img {
+    display: block;
+    width: 30vw;
+}
+
+/* one slice of the body */
+.row {
+    position: relative;
+}
+
+/* the piece (hat, phone...)  */
+.piece {
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: appear 1s;
+}
+
+/* the project name next to each piece */
+.label {
+    font-family: monospace;
+    font-size: 12px;
+    color: black;
+    background-color: white;
+}
+
+/* the label sits at the bottom right of its slice, and appears a bit later */
+.row .label {
+    position: absolute;
+    left: 31vw;
+    bottom: 0;
+    color: crimson;
+    text-decoration: underline;
+    animation: appear 2s;
+}
+
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+    }
+    40% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* the links in the body map are red */
+.body-map a {
+    color: crimson;
+}
+
+.hint {
+    font-family: monospace;
+    font-size: 12px;
+    color: gray;
+    margin-left: 45vw;
+}
+
+
+/* ---------- PROJECT PAGES  ---------- */
+
+.page {
+    width: 60vw;
+    margin-left: 20vw;
+}
+
+.part-number {
+    font-family: monospace;
+    color: crimson;
+    margin: 0;
+}
+
+h1 {
+    font-size: 48px;
+    margin-top: 0;
+}
+
+.project {
+    margin-bottom: 60px;
+}
+
+/* every picture inside a project */
+.project img {
+    width: 100%;
+    background-color: lightgray;
+}
+
+/* ---------- project pages ---------- */
+
+
+.texture {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    opacity: 0.12;
+    z-index: -1;
+}
+
+
+.art {
+    position: relative;
+}
+
+
+.cutout {
+    position: absolute;
+}
+
+
+.big-number {
+    position: absolute;
+    top: 0;
+    left: -15vw;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 96px;
+    border: 2px solid black;
+    padding: 0 10px;
+    margin: 0;
+}
+
+
+.code {
+    font-family: monospace;
+    font-size: 12px;
+    color: gray;
+}
+
+
+summary {
+    font-family: monospace;
+    color: crimson;
+    margin-bottom: 30px;
+}
+
+
+.project video {
+    width: 100%;
+}

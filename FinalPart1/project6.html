@@ -1,0 +1,51 @@
+
+<html>
+    <head>
+        <title> My Camera Roll - Ann Pan </title>
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="style.css" />
+        <!--library imports-->
+        <script src="p5.min.js"></script>
+        <!-- my sketch -->
+        <script src="sketches/project6.js"></script>
+    </head>
+    <body>
+
+        <!-- texture -->
+        <img class="texture" src="images/p6Texture.jpg" alt="" />
+
+        <!-- menu -->
+        <p class="menu">
+            <a href="index.html">Ann Pan</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">All Projects</a>
+            <a href="random.html">What I Learned</a>
+        </p>
+
+        <div class="page art">
+
+            <!-- cut-outs around the page -->
+            <img class="cutout" src="images/p6CutCircle.png" alt="" style="top: 0; right: -17vw; width: 14vw;" />
+            <!-- the idea for the jumping dots: scrolling through my camera roll -->
+            <!-- autoplay + loop + muted learned from AI -->
+            <video class="cutout" src="videos/camera-roll-scroll.mp4" autoplay loop muted playsinline style="top: 260px; left: -17vw; width: 13vw;"></video>
+
+            <p class="big-number">04</p>
+
+            <p class="code">260403 / P5.JS / 800 x 600 / ONE WEEK OF PHOTOS</p>
+
+            <p class="part-number">04 / Phone</p>
+            <h1>My Camera Roll</h1>
+
+            <!--  p5  -->
+            <div id="p5canvas"></div>
+
+            <p>A data portrait made from one week of photos in my phone. Each colored dot is a group of photos sorted by what they show, and the circle splits them in two: dots inside are photos I kept to myself, dots outside are the ones I posted.</p>
+
+            <p><a href="digital.html">back to the body</a></p>
+            <p><a href="projects.html">back to all projects</a></p>
+
+        </div>
+
+    </body>
+</html>

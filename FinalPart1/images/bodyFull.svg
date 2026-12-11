@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -100 400 1700" width="400" height="1700">
+<!-- Body drawing: original line drawing made by Claude (Anthropic AI) for Ann Pan's website, 2026. -->
+<style>
+.o{fill:none;stroke:#111;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.w{fill:#fff;stroke:#111;stroke-width:1.3;stroke-linejoin:round}
+.d{fill:none;stroke:#111;stroke-width:0.6;stroke-linecap:round}
+.h{fill:none;stroke:#111;stroke-width:0.6;stroke-dasharray:4 3}
+.c{fill:none;stroke:#999;stroke-width:0.5;stroke-dasharray:14 3 2 3}
+.l{fill:none;stroke:#111;stroke-width:0.4}
+.k{fill:#111}
+.t{font-family:monospace;font-size:7.5px;fill:#111}
+.s{font-family:monospace;font-size:9px;fill:crimson}
+.r{fill:none;stroke:crimson;stroke-width:1.2}
+.p{fill:crimson}
+</style>
+
+<defs>
+<!-- one half of the body (viewer's left). It is drawn twice: once normal, once mirrored. -->
+<g id="half">
+  <!-- head -->
+  <path class="o" d="M200,20 C162,20 140,50 140,108 C140,150 152,182 174,202 Q187,212 200,214"/>
+  <path class="d" d="M200,44 C180,46 162,58 154,80 C150,95 150,110 152,124"/>
+  <path class="o" d="M162,110 Q176,101 190,110 Q176,116 162,110 Z"/>
+  <circle class="d" cx="176" cy="109.5" r="3.5"/>
+  <path class="l" d="M150,110 L200,110"/>
+  <path class="o" d="M141,96 C130,98 129,132 142,136"/>
+  <path class="d" d="M139,104 C134,108 134,124 140,128"/>
+  <path class="d" d="M196,118 L192,148 L200,152"/>
+  <path class="d" d="M188,176 L200,176"/>
+  <path class="d" d="M146,150 C154,166 164,178 176,186"/>
+
+  <!-- neck -->
+  <path class="o" d="M180,207 C179,228 177,248 170,262"/>
+  <path class="d" d="M180,225 L200,225 M178,243 L200,243"/>
+  <path class="d" d="M182,214 C186,232 192,250 198,268"/>
+
+  <!-- shoulder and torso -->
+  <path class="o" d="M170,262 C140,270 110,276 92,288 C80,296 73,310 75,326"/>
+  <path class="d" d="M198,276 C172,280 140,282 112,294"/>
+  <circle class="o" cx="100" cy="306" r="16"/>
+  <circle class="d" cx="100" cy="306" r="6"/>
+  <path class="l" d="M78,306 L122,306 M100,284 L100,328"/>
+  <path class="d" d="M82,322 C88,344 94,362 100,382 M118,302 C116,332 112,360 104,384"/>
+  <path class="o" d="M124,346 C128,400 140,470 140,560 C140,620 126,680 122,740"/>
+  <path class="d" d="M198,322 C170,314 142,326 130,356 C150,392 180,398 198,390"/>
+  <path class="d" d="M198,410 C172,404 150,414 134,430 M198,428 C172,422 150,432 135,448 M198,446 C172,440 150,450 136,466 M198,464 C172,458 150,468 137,484 M198,482 C172,476 150,486 138,502"/>
+  <path class="d" d="M196,300 L196,404 M196,404 L188,412"/>
+  <path class="d" d="M174,512 C176,560 178,600 184,646"/>
+  <path class="d" d="M176,540 L198,540 M177,572 L198,572 M179,604 L198,604"/>
+  <circle class="h" cx="200" cy="596" r="4"/>
+  <circle class="k" cx="107.8" cy="298.2" r="1"/><circle class="k" cx="92.2" cy="298.2" r="1"/>
+  <circle class="k" cx="92.2" cy="313.8" r="1"/><circle class="k" cx="107.8" cy="313.8" r="1"/>
+  <circle class="k" cx="160.8" cy="1151.2" r="1"/><circle class="k" cx="143.2" cy="1151.2" r="1"/>
+  <circle class="k" cx="143.2" cy="1168.8" r="1"/><circle class="k" cx="160.8" cy="1168.8" r="1"/>
+  <path class="d" d="M168,830 C164,900 162,1000 164,1110"/>
+  <path class="l" d="M130,1000 L140,1003 M131,1020 L141,1023 M132,1040 L142,1043"/>
+  <path class="d" d="M140,520 C150,560 160,600 172,650"/>
+  <path class="d" d="M136,690 C158,730 182,780 196,806"/>
+  <path class="o" d="M196,806 Q198,812 200,812"/>
+  <circle class="h" cx="160" cy="772" r="12"/>
+  <path class="h" d="M160,784 L154,1140"/>
+
+  <!-- upper arm and elbow -->
+  <path class="o" d="M75,326 C71,380 73,440 78,494"/>
+  <path class="o" d="M124,346 C122,400 112,452 106,494"/>
+  <path class="d" d="M96,340 C102,390 104,440 98,486"/>
+  <circle class="o" cx="92" cy="506" r="13"/>
+  <circle class="d" cx="92" cy="506" r="5"/>
+  <path class="o" d="M78,494 C74,502 74,512 78,520 M106,494 C110,502 110,512 106,520"/>
+
+  <!-- forearm -->
+  <path class="o" d="M78,520 C70,580 70,630 74,672"/>
+  <path class="o" d="M106,520 C112,570 104,630 96,672"/>
+  <path class="d" d="M86,522 C82,580 82,630 84,670 M98,522 C100,580 96,630 90,670"/>
+
+  <!-- wrist -->
+  <path class="o" d="M74,672 L74,702 M96,672 L96,702"/>
+  <path class="h" d="M74,687 L96,687"/>
+
+  <!-- hand and fingers -->
+  <path class="o" d="M74,702 C68,730 68,760 72,788"/>
+  <path class="o" d="M96,702 C104,730 104,760 100,786"/>
+  <path class="d" d="M78,712 L76,786 M85,712 L84,788 M92,712 L92,786"/>
+  <path class="o" d="M100,746 C108,758 111,780 107,796 Q104,801 100,796 L98,780"/>
+  <path class="o" d="M72,788 L72,818 Q75,824 78,818 L78,788"/>
+  <path class="o" d="M79,788 L79,828 Q82,834 85,828 L85,788"/>
+  <path class="o" d="M86,788 L86,826 Q89,832 92,826 L92,788"/>
+  <path class="o" d="M93,788 L93,816 Q96,822 99,816 L99,788"/>
+  <path class="d" d="M72,800 L78,800 M79,802 L85,802 M86,802 L92,802 M93,800 L99,800 M72,810 L78,810 M79,815 L85,815 M86,814 L92,814 M93,809 L99,809"/>
+
+  <!-- thigh -->
+  <path class="o" d="M122,740 C118,840 124,1020 130,1140"/>
+  <path class="o" d="M196,812 C190,900 178,1040 174,1140"/>
+  <path class="d" d="M152,790 C146,880 150,990 158,1112 M130,860 C136,950 142,1040 142,1112"/>
+
+  <!-- knee -->
+  <circle class="o" cx="152" cy="1160" r="18"/>
+  <circle class="d" cx="152" cy="1160" r="7"/>
+  <path class="l" d="M128,1160 L176,1160 M152,1136 L152,1184"/>
+  <path class="o" d="M130,1140 C126,1155 126,1170 130,1182 M174,1140 C178,1155 178,1170 174,1182"/>
+
+  <!-- lower leg -->
+  <path class="o" d="M130,1182 C122,1240 126,1350 138,1494"/>
+  <path class="o" d="M174,1182 C182,1240 176,1360 164,1494"/>
+  <path class="d" d="M154,1190 C152,1280 152,1380 152,1486 M134,1200 C128,1260 132,1320 142,1362"/>
+
+  <!-- ankle and foot -->
+  <path class="o" d="M138,1494 Q134,1501 138,1508 M164,1494 Q169,1501 164,1508"/>
+  <circle class="d" cx="151" cy="1501" r="7"/>
+  <path class="o" d="M138,1508 C136,1526 130,1538 123,1548 C117,1556 116,1566 118,1572 L182,1572 C184,1564 183,1556 178,1548 C172,1538 166,1526 164,1508"/>
+  <path class="d" d="M118,1564 Q124,1554 131,1563 Q137,1553 144,1562 Q150,1552 157,1561 Q164,1551 171,1561 Q177,1552 182,1564"/>
+  <path class="d" d="M151,1510 C150,1524 150,1536 151,1548"/>
+  <path class="o" d="M118,1575 L184,1575"/>
+</g>
+</defs>
+
+<!-- center line -->
+<path class="c" d="M200,-96 L200,1594"/>
+
+<!-- the body: left half, then the same half mirrored -->
+<use href="#half"/>
+<use href="#half" transform="matrix(-1 0 0 1 400 0)"/>
+
+<!-- DIGITAL -->
+<!-- halo with bunny ears above the head, drawn like a part taken off the body -->
+<path class="h" d="M158,-38 L146,52 M242,-38 L254,52"/>
+<path class="o" d="M188,-47 C182,-60 177,-80 183,-92 C190,-97 195,-80 194,-48"/>
+<path class="d" d="M187.5,-53 C185,-65 183.5,-78 186,-87"/>
+<path class="o" d="M212,-47 C218,-60 223,-80 217,-92 C210,-97 205,-80 206,-48"/>
+<path class="d" d="M212.5,-53 C215,-65 216.5,-78 214,-87"/>
+<ellipse class="w" cx="200" cy="-40" rx="44" ry="8"/>
+<ellipse class="d" cx="200" cy="-40" rx="36" ry="5"/>
+<circle class="k" cx="160" cy="-38" r="1.3"/>
+<circle class="k" cx="240" cy="-38" r="1.3"/>
+<path class="l" d="M38,-40 L156,-40"/><circle class="k" cx="156" cy="-40" r="1.5"/><text class="t" x="6" y="-38">260100</text>
+
+<!-- watch on the left wrist (viewer's right) -->
+<rect class="w" x="302" y="664" width="26" height="46" rx="3"/>
+<path class="d" d="M302,672 L328,672 M302,702 L328,702"/>
+<circle class="w" cx="315" cy="687" r="10"/>
+<circle class="d" cx="315" cy="687" r="7"/>
+<path class="d" d="M315,687 L315,680 M315,687 L320,689"/>
+<circle class="k" cx="311" cy="684" r="1.2"/>
+<circle class="k" cx="319" cy="683" r="1"/>
+<circle class="k" cx="312" cy="692" r="1.1"/>
+<rect class="o" x="328" y="685" width="3" height="4"/>
+  <path class="l" d="M358,687 L331,687"/><circle class="k" cx="331" cy="687" r="1.5"/><text class="t" x="362" y="689">260302</text>
+
+<!-- phone next to the left hand (viewer's right), drawn like a part taken out of the body -->
+<path class="h" d="M315,838 L326,876"/>
+<rect class="w" x="300" y="878" width="52" height="98" rx="7"/>
+<path class="o" d="M352,898 L354.5,898 L354.5,914 L352,914"/>
+<path class="o" d="M320,882.5 L332,882.5"/>
+<rect class="d" x="304" y="887" width="44" height="80" rx="2"/>
+<circle class="k" cx="307" cy="891" r="1.3"/><circle class="k" cx="313" cy="891" r="1.3"/><circle class="k" cx="319" cy="891" r="1.3"/><circle class="k" cx="325" cy="891" r="1.3"/><circle class="k" cx="331" cy="891" r="1.3"/><circle class="k" cx="337" cy="891" r="1.3"/><circle class="k" cx="343" cy="891" r="1.3"/><circle class="k" cx="310" cy="897" r="1.3"/><circle class="k" cx="316" cy="897" r="1.3"/><circle class="k" cx="322" cy="897" r="1.3"/><circle class="k" cx="328" cy="897" r="1.3"/><circle class="k" cx="334" cy="897" r="1.3"/><circle class="k" cx="340" cy="897" r="1.3"/><circle class="k" cx="307" cy="903" r="1.3"/><circle class="k" cx="313" cy="903" r="1.3"/><circle class="k" cx="319" cy="903" r="1.3"/><circle class="k" cx="325" cy="903" r="1.3"/><circle class="k" cx="331" cy="903" r="1.3"/><circle class="k" cx="337" cy="903" r="1.3"/><circle class="k" cx="343" cy="903" r="1.3"/><circle class="k" cx="310" cy="909" r="1.3"/><circle class="k" cx="316" cy="909" r="1.3"/><circle class="k" cx="322" cy="909" r="1.3"/><circle class="k" cx="328" cy="909" r="1.3"/><circle class="k" cx="334" cy="909" r="1.3"/><circle class="k" cx="340" cy="909" r="1.3"/><circle class="k" cx="307" cy="915" r="1.3"/><circle class="k" cx="313" cy="915" r="1.3"/><circle class="p" cx="325" cy="915" r="1.3"/><circle class="k" cx="337" cy="915" r="1.3"/><circle class="k" cx="343" cy="915" r="1.3"/><circle class="k" cx="310" cy="921" r="1.3"/><circle class="p" cx="316" cy="921" r="1.3"/><circle class="p" cx="322" cy="921" r="1.3"/><circle class="p" cx="328" cy="921" r="1.3"/><circle class="p" cx="334" cy="921" r="1.3"/><circle class="k" cx="307" cy="927" r="1.3"/><circle class="p" cx="319" cy="927" r="1.3"/><circle class="p" cx="325" cy="927" r="1.3"/><circle class="p" cx="331" cy="927" r="1.3"/><circle class="p" cx="337" cy="927" r="1.3"/><circle class="k" cx="343" cy="927" r="1.3"/><circle class="k" cx="310" cy="933" r="1.3"/><circle class="p" cx="316" cy="933" r="1.3"/><circle class="p" cx="322" cy="933" r="1.3"/><circle class="p" cx="328" cy="933" r="1.3"/><circle class="p" cx="334" cy="933" r="1.3"/><circle class="k" cx="307" cy="939" r="1.3"/><circle class="k" cx="313" cy="939" r="1.3"/><circle class="p" cx="325" cy="939" r="1.3"/><circle class="k" cx="337" cy="939" r="1.3"/><circle class="k" cx="343" cy="939" r="1.3"/><circle class="k" cx="310" cy="945" r="1.3"/><circle class="k" cx="316" cy="945" r="1.3"/><circle class="k" cx="322" cy="945" r="1.3"/><circle class="k" cx="328" cy="945" r="1.3"/><circle class="k" cx="334" cy="945" r="1.3"/><circle class="k" cx="340" cy="945" r="1.3"/><circle class="k" cx="307" cy="951" r="1.3"/><circle class="k" cx="313" cy="951" r="1.3"/><circle class="k" cx="319" cy="951" r="1.3"/><circle class="k" cx="325" cy="951" r="1.3"/><circle class="k" cx="331" cy="951" r="1.3"/><circle class="k" cx="337" cy="951" r="1.3"/><circle class="k" cx="343" cy="951" r="1.3"/><circle class="k" cx="310" cy="957" r="1.3"/><circle class="k" cx="316" cy="957" r="1.3"/><circle class="k" cx="322" cy="957" r="1.3"/><circle class="k" cx="328" cy="957" r="1.3"/><circle class="k" cx="334" cy="957" r="1.3"/><circle class="k" cx="340" cy="957" r="1.3"/><circle class="k" cx="307" cy="963" r="1.3"/><circle class="k" cx="313" cy="963" r="1.3"/><circle class="k" cx="319" cy="963" r="1.3"/><circle class="k" cx="325" cy="963" r="1.3"/><circle class="k" cx="331" cy="963" r="1.3"/><circle class="k" cx="337" cy="963" r="1.3"/><circle class="k" cx="343" cy="963" r="1.3"/>
+<circle class="l" cx="326" cy="927" r="14"/>
+<path class="o" d="M319,971.5 L333,971.5"/>
+<path class="l" d="M358,940 L353,940"/><circle class="k" cx="353" cy="940" r="1.5"/><text class="t" x="362" y="942">260403</text>
+
+<!-- giant knife next to the right hand (viewer's left), drawn like a part taken out of the body -->
+<path class="h" d="M84,837 L68,996"/>
+<rect class="w" x="59" y="998" width="18" height="38" rx="3"/>
+<circle class="d" cx="68" cy="1009" r="1.8"/>
+<circle class="d" cx="68" cy="1025" r="1.8"/>
+<rect class="w" x="54" y="1036" width="28" height="6"/>
+<path class="w" d="M56,1042 L56,1124 Q56,1131 58,1132 C70,1130 80,1118 80,1100 L80,1042 Z"/>
+<path class="d" d="M74,1044 L74,1100 C74,1114 68,1124 60,1129"/>
+<path class="l" d="M92,998 L92,1132 M88,998 L96,998 M88,1132 L96,1132"/>
+<text class="t" transform="translate(101,1086) rotate(-90)">L 320</text>
+<path class="l" d="M38,1018 L59,1018"/><circle class="k" cx="59" cy="1018" r="1.5"/><text class="t" x="6" y="1020">260404</text>
+
+<!-- cat teaser wand in the right hand (viewer's left): Here, Kitty Kitty -->
+<path class="o" d="M70,760 L24,734"/>
+<path class="d" d="M24,734 C16,728 12,736 6,730 M24,734 C18,724 22,720 16,716 M24,734 C14,736 12,744 6,742 M24,734 C20,742 14,748 10,754"/>
+<circle class="w" cx="27" cy="737" r="2.5"/>
+<path class="l" d="M38,776 L44,749"/><circle class="k" cx="44" cy="749" r="1.5"/><text class="t" x="6" y="778">260405</text>
+<!-- /DIGITAL -->
+
+<!-- PHYSICAL -->
+<!-- latex light hat on the head: a lampshade crown with a soft brim and a bow -->
+<path class="h" d="M200,-36 L200,-50 M186,-34 L178,-46 M214,-34 L222,-46"/>
+<path class="w" d="M168,40 L174,-26 L226,-26 L232,40 Z"/>
+<ellipse class="w" cx="200" cy="-26" rx="26" ry="5"/>
+<path class="d" d="M182,-21 L188,36 M200,-21 L200,38 M218,-21 L212,36 M173,-4 C190,2 210,2 227,-4 M171,16 C190,22 210,22 229,16"/>
+<path class="w" d="M118,44 C130,30 170,36 200,36 C230,36 270,30 282,44 C270,58 230,54 200,54 C170,54 130,58 118,44 Z"/>
+<path class="d" d="M132,46 C150,50 175,50 200,50 C225,50 250,50 268,46"/>
+<path class="w" d="M176,34 L160,24 L161,44 Z"/>
+<path class="w" d="M176,34 L192,24 L191,44 Z"/>
+<circle class="k" cx="176" cy="34" r="2.2"/>
+<path class="l" d="M358,-8 L228,-8"/><circle class="k" cx="228" cy="-8" r="1.5"/><text class="t" x="362" y="-6">260106</text>
+
+<!-- ruffle collar around the neck (Wearable Diary) -->
+<path class="w" d="M166,252 C180,262 220,262 234,252 L238,262 C222,274 178,274 162,262 Z"/>
+<path class="o" d="M162,262 Q165,272 171,267 Q175,277 182,270 Q187,280 194,272 Q200,281 206,272 Q213,280 218,270 Q225,277 229,267 Q235,272 238,262"/>
+<path class="d" d="M170,258 L168,266 M180,261 L179,270 M190,263 L190,272 M200,263 L200,273 M210,263 L210,272 M220,261 L221,270 M230,258 L232,266"/>
+<rect class="w" x="222" y="268" width="7" height="14" rx="1" transform="rotate(-8 225 268)"/>
+<path class="d" d="M223,273 L229,272 M223.5,277 L229.5,276"/>
+<path class="l" d="M358,262 L240,262"/><circle class="k" cx="240" cy="262" r="1.5"/><text class="t" x="362" y="264">260105</text>
+
+<!-- plushie cat next to the right forearm (viewer's left), like it is held in the arm -->
+<path class="h" d="M44,566 L72,580"/>
+<path class="l" d="M6,548 L34,548"/><text class="t" x="6" y="545">260506</text>
+<g transform="translate(-26.5,-440.5) scale(0.75)">
+<path class="w" d="M62,1356 C50,1372 47,1402 55,1420 L101,1420 C107,1402 101,1378 84,1358 Z"/>
+<path class="o" d="M100,1414 C114,1412 118,1394 109,1385 C106,1382 103,1384 104,1388"/>
+<path class="w" d="M57,1338 L55,1318 L68,1330 Z"/>
+<path class="w" d="M73,1330 L86,1318 L85,1338 Z"/>
+<circle class="w" cx="70" cy="1344" r="16"/>
+<path class="h" d="M70,1328 L70,1360 M79,1362 C84,1380 86,1400 83,1420"/>
+<path class="d" d="M61,1342 L66,1347 M66,1342 L61,1347 M74,1342 L79,1347 M79,1342 L74,1347"/>
+<path class="d" d="M68,1351 L70,1353 L72,1351"/>
+<path class="d" d="M54,1352 L46,1350 M54,1355 L46,1357 M86,1352 L94,1350 M86,1355 L94,1357"/>
+<path class="d" d="M66,1392 L66,1420 M75,1392 L75,1420"/>
+<path class="d" d="M88,1378 L97,1385 M90,1392 L100,1396 M58,1386 L64,1381"/>
+</g>
+
+<!-- paper sumo wrestlers on a cardboard ring, next to the right knee (viewer's left) -->
+<path class="h" d="M128,1176 L98,1250"/>
+<ellipse class="w" cx="72" cy="1262" rx="40" ry="9"/>
+<ellipse class="h" cx="72" cy="1262" rx="32" ry="6"/>
+<rect class="w" x="52" y="1236" width="14" height="22" rx="1"/>
+<rect class="w" x="54" y="1225" width="10" height="10" rx="1"/>
+<rect class="w" x="80" y="1238" width="14" height="20" rx="1"/>
+<rect class="w" x="82" y="1229" width="10" height="9" rx="1"/>
+<path class="d" d="M66,1244 L80,1245 M66,1249 L80,1248"/>
+<circle class="k" cx="57" cy="1229" r="0.9"/><circle class="k" cx="61" cy="1229" r="0.9"/>
+<circle class="k" cx="85" cy="1233" r="0.9"/><circle class="k" cx="89" cy="1233" r="0.9"/>
+<path class="l" d="M38,1212 L54,1226"/><circle class="k" cx="54" cy="1226" r="1.5"/><text class="t" x="6" y="1214">260507</text>
+
+<!-- ring brace on the left shin (viewer's right) -->
+<ellipse class="o" cx="248" cy="1250" rx="34" ry="6"/>
+<ellipse class="o" cx="248" cy="1390" rx="30" ry="6"/>
+<path class="d" d="M218,1252 L222,1392 M278,1252 L274,1392 M248,1256 L248,1396"/>
+<path class="d" d="M214,1250 L232,1252 M282,1250 L264,1252 M218,1390 L234,1391 M278,1390 L262,1391"/>
+<circle class="k" cx="218" cy="1252" r="1.8"/>
+<circle class="k" cx="278" cy="1252" r="1.8"/>
+<circle class="k" cx="222" cy="1392" r="1.8"/>
+<circle class="k" cx="274" cy="1392" r="1.8"/>
+  <path class="l" d="M358,1250 L282,1250"/><circle class="k" cx="282" cy="1250" r="1.5"/><text class="t" x="362" y="1252">260504</text>
+  <path class="l" d="M358,1390 L278,1390"/><circle class="k" cx="278" cy="1390" r="1.5"/><text class="t" x="362" y="1392">260505</text>
+
+<!-- whiskers coming out of the ring brace on the left shin (viewer's right): steel wire with looped tips -->
+<path class="d" d="M278,1322 C298,1318 316,1312 334,1304 M278,1340 C300,1340 320,1338 340,1334 M277,1358 C296,1362 312,1368 328,1376 M219,1334 C206,1330 198,1324 190,1316"/>
+<circle class="d" cx="336" cy="1303" r="2"/><circle class="d" cx="342" cy="1334" r="2"/><circle class="d" cx="330" cy="1377" r="2"/><circle class="d" cx="188" cy="1315" r="2"/>
+
+<!-- /PHYSICAL -->
+
+<!-- ground line -->
+<path class="h" d="M96,1588 L280,1588"/>
+
+<!-- part numbers, left side -->
+<g>
+  <path class="l" d="M38,62 L146,62"/><circle class="k" cx="146" cy="62" r="1.5"/><text class="t" x="6" y="64">260101</text>
+  <path class="l" d="M38,128 L136,118"/><circle class="k" cx="136" cy="118" r="1.5"/><text class="t" x="6" y="130">260102</text>
+  <path class="l" d="M38,236 L178,236"/><circle class="k" cx="178" cy="236" r="1.5"/><text class="t" x="6" y="238">260103</text>
+  <path class="l" d="M38,300 L86,300"/><circle class="k" cx="86" cy="300" r="1.5"/><text class="t" x="6" y="302">260201</text>
+  <path class="l" d="M38,506 L79,506"/><circle class="k" cx="79" cy="506" r="1.5"/><text class="t" x="6" y="508">260202</text>
+  <path class="l" d="M38,687 L74,687"/><circle class="k" cx="74" cy="687" r="1.5"/><text class="t" x="6" y="689">260301</text>
+  <path class="l" d="M38,812 L72,812"/><circle class="k" cx="72" cy="812" r="1.5"/><text class="t" x="6" y="814">260401</text>
+  <path class="l" d="M38,1160 L134,1160"/><circle class="k" cx="134" cy="1160" r="1.5"/><text class="t" x="6" y="1162">260502</text>
+  <path class="l" d="M38,1290 L126,1290"/><circle class="k" cx="126" cy="1290" r="1.5"/><text class="t" x="6" y="1292">260503</text>
+  <path class="l" d="M38,1552 L122,1552"/><circle class="k" cx="122" cy="1552" r="1.5"/><text class="t" x="6" y="1554">260601</text>
+</g>
+
+<!-- part numbers, right side -->
+<g>
+  <path class="l" d="M358,118 L264,118"/><circle class="k" cx="264" cy="118" r="1.5"/><text class="t" x="362" y="120">260104</text>
+  <path class="l" d="M358,294 L288,294"/><circle class="k" cx="288" cy="294" r="1.5"/><text class="t" x="362" y="296">260203</text>
+  <path class="l" d="M358,450 L262,450"/><circle class="k" cx="262" cy="450" r="1.5"/><text class="t" x="362" y="452">260204</text>
+  <path class="l" d="M358,752 L302,770"/><circle class="k" cx="302" cy="770" r="1.5"/><text class="t" x="362" y="754">260402</text>
+  <path class="l" d="M358,1060 L274,1060"/><circle class="k" cx="274" cy="1060" r="1.5"/><text class="t" x="362" y="1062">260501</text>
+  <path class="l" d="M358,1490 L256,1501"/><circle class="k" cx="256" cy="1501" r="1.5"/><text class="t" x="362" y="1492">260602</text>
+</g>
+
+<!-- MARKS -->
+
+</svg>
